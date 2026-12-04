@@ -6,6 +6,8 @@ Este repositório apresenta um modelo de banco de dados orientado a grafos (**Ne
 
 O script principal ([`comportamento_modelo.cypher`](./comportamento_modelo.cypher)) define o esquema do grafo (restrições de integridade e índices), instancia os indivíduos do grupo familiar, mapeia os recursos ecológicos do ambiente e simula um ciclo diário completo de atividades e interações sociais georreferenciadas.
 
+> 📄 **Resumo Expandido (Estudo de Caso):** Uma análise conceitual, lógica e metodológica detalhada deste modelo de banco de dados de grafos está disponível em [Resumo Expandido (PDF)](./docs/resumo_expandido_desenvolvimento_de_um_modelo_de_banco_de_dados_de_grafos_no_contexto_de_registros_comportamentais_de_macaca_mulatta.pdf).
+
 ---
 
 ## Sumário
@@ -380,6 +382,7 @@ ORDER BY distancia_metros ASC;
 - **ADHIKARI, Ramchandra.** Ethogram and time budgeting of rhesus monkey *Macaca mulatta* (Zimmermann, 1789) in Ramdhuni forest, Nepal. *Journal of Research and Development*, v. 6, n. 1, p. 39–50, maio 2023. DOI: https://doi.org/10.3126/jrdn.v6i01.55238.
 - **ALTMANN, Stuart A.** A field study of the sociobiology of rhesus monkeys, *Macaca mulatta*. *Annals of the New York Academy of Sciences*, v. 102, p. 338–435, 1962.
 - **HILL, David A.** Social relationships between adult male and female rhesus macaques: II. non-sexual affiliative behaviour. *Primates*, v. 31, n. 1, p. 33–50, jan. 1990. DOI: https://doi.org/10.1007/BF02382930.
+- **ROBINSON, Lauren M. et al.** Rhesus macaque personality, dominance, behavior, and health. *American Journal of Primatology*, v. 80, n. 2, e22739, fev. 2018. DOI: https://doi.org/10.1002/ajp.22739.
 
 ### Teoria dos Grafos, Bancos de Dados de Grafos e Ciência de Dados Biológicos
 

@@ -6,6 +6,8 @@ This repository presents a **Neo4j / Cypher** graph database model designed to r
 
 The core script ([`comportamento_modelo.cypher`](./comportamento_modelo.cypher)) defines the graph schema (uniqueness constraints and indexes), instantiates the individuals in the family group, maps environmental resources, and simulates a complete 24-hour cycle of georeferenced activities and social interactions.
 
+> 📄 **Extended Abstract (Case Study):** A detailed conceptual, logical, and methodological discussion of this graph database model is available in [Extended Abstract (PDF)](./docs/extended_abstract_development_of_a_graph_database_model_for_behavioral_records_of_macaca_mulatta.pdf).
+
 > **Note on Schema Identifiers:** Node labels, relationship types, and property values in the Cypher script are written in Portuguese (e.g., `:Macaco`, `:Comportamento`, `:REALIZA`, `:AFETA`). All code snippets and queries below preserve these exact identifiers so they run out-of-the-box against the database.
 
 ---
@@ -384,6 +386,7 @@ ORDER BY distance_meters ASC;
 - **ADHIKARI, Ramchandra.** Ethogram and time budgeting of rhesus monkey *Macaca mulatta* (Zimmermann, 1789) in Ramdhuni forest, Nepal. *Journal of Research and Development*, v. 6, n. 1, p. 39–50, May 2023. DOI: https://doi.org/10.3126/jrdn.v6i01.55238.
 - **ALTMANN, Stuart A.** A field study of the sociobiology of rhesus monkeys, *Macaca mulatta*. *Annals of the New York Academy of Sciences*, v. 102, p. 338–435, 1962.
 - **HILL, David A.** Social relationships between adult male and female rhesus macaques: II. non-sexual affiliative behaviour. *Primates*, v. 31, n. 1, p. 33–50, Jan. 1990. DOI: https://doi.org/10.1007/BF02382930.
+- **ROBINSON, Lauren M. et al.** Rhesus macaque personality, dominance, behavior, and health. *American Journal of Primatology*, v. 80, n. 2, e22739, Feb. 2018. DOI: https://doi.org/10.1002/ajp.22739.
 
 ### Graph Theory, Graph Databases, and Biological Data Science
 
